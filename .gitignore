@@ -1,0 +1,34 @@
+backend/coordinator/HELP.md
+backend/coordinator/target/
+backend/coordinator/.mvn/wrapper/maven-wrapper.jar
+!**/backend/coordinator/src/main/**/target/
+!**/backend/coordinator/src/test/**/target/
+
+### STS ###
+backend/coordinator/.apt_generated
+backend/coordinator/.classpath
+backend/coordinator/.factorypath
+backend/coordinator/.project
+backend/coordinator/.settings
+backend/coordinator/.springBeans
+backend/coordinator/.sts4-cache
+
+### IntelliJ IDEA ###
+backend/coordinator/.idea
+backend/coordinator/*.iws
+backend/coordinator/*.iml
+backend/coordinator/*.ipr
+
+### NetBeans ###
+/backend/coordinator/nbproject/private/
+/backend/coordinator/nbbuild/
+/backend/coordinator/dist/
+/backend/coordinator/nbdist/
+/backend/coordinator/.nb-gradle/
+backend/coordinator/build/
+!**/backend/coordinator/src/main/**/build/
+!**/backend/coordinator/src/test/**/build/
+
+### VS Code ###
+backend/coordinator/.vscode/
+backend/coordinator/.env
